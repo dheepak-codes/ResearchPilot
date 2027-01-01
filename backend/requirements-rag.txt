@@ -1,0 +1,5 @@
+faiss-cpu==1.16.1
+langchain-text-splitters==1.2.0
+numpy==2.5.5
+pypdf==7.4.2
+python-multipart==0.0.37
